@@ -11,7 +11,7 @@ For more information on available databases, visit [IPGeolocation.io databases i
 - **Geolocation Enrichment**: Automatically enriches documents with detailed geolocation data such as country, city, latitude, longitude and much more.
 - **Currency Information**: Adds currency data based on the IP address location.
 - **Security Details**: Includes security-related information such as whether the IP is a known attacker, proxy, or belongs to a cloud provider.
-- **Timezone Data**: Provides time zone information for the IP address, including the current time and offset.
+- **Time Zone Data**: Provides time zone information for the IP address, including the current time and offset.
 
 ## Installation
 
