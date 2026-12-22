@@ -26,7 +26,7 @@ Please refer to [installation.md](https://github.com/IPGeolocation/es-ipgeo-inge
 5. **Run the Setup Database Script**: Configure and download the necessary databases using the provided script.
 6. **Verify Installation**: Ensure the databases are correctly placed and restart Elasticsearch.
 
-## Usage with Elasticsearch
+## Usage With Elasticsearch
 
 Refer to [usage-with-es.md](https://github.com/IPGeolocation/es-ipgeo-ingest-processor/blob/main/docs/usage-with-es.md) for detailed instructions on how to use this plugin with Elasticsearch, including example configurations and sample data.
 
