@@ -15,7 +15,7 @@ The IPGeo Ingest Processor comes with the following options:
 | `language`       | No       | IPGeolocation database supports different language translations. The default is `en` (English).                                                        |
 | `fields`         | No       | Used to specify which fields to include while querying the database.                                                                                   |
 | `excludes`       | No       | Used to specify which fields to exclude while querying the database.                                                                                   |
-| `include`        | No       | Used to specify additional data to include in the response. Details on these fields can be found in the [API documentation](https://ipgeolocation.io/documentation/ip-geolocation-api.html). |
+| `include`        | No       | Used to specify additional data to include in the response. Details on these fields can be found in the [API documentation](https://ipgeolocation.io/documentation/ip-location-api.html). |
 
 ### Creating a Simple Pipeline
 
